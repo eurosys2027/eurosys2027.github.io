@@ -27,126 +27,7 @@
 
   <!-- Navigation -->
 
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
-    <div class="container">
-
-  <!-- Brand -->
-  <a class="navbar-brand js-scroll-trigger" href="index.html">
-    <img src="img/logoeuro27.png" alt="EuroSys 2027"
-         style="max-height:18px; margin-top:-3px;">
-  </a>
-
-  <!-- Mobile button -->
-  <button class="navbar-toggler collapsed" type="button"
-      data-toggle="collapse"
-      data-target="#navbarResponsive"
-      aria-controls="navbarResponsive"
-      aria-expanded="false"
-      aria-label="Toggle navigation">
-    Menu
-  </button>
-
-  <!-- Navbar -->
-  <div class="collapse navbar-collapse" id="navbarResponsive">
-    <ul class="navbar-nav text-uppercase ml-auto">
-
-      <!-- Calls -->
-      <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           data-toggle="dropdown"
-           aria-haspopup="true"
-           aria-expanded="false">
-          Calls
-        </a>
-
-        <div class="dropdown-menu">
-          <a class="dropdown-item" href="cfp.html">Call for Papers</a>
-          <a class="dropdown-item" href="workshop.html">Call for Workshops</a>
-          <a class="dropdown-item" href="https://sysartifacts.github.io/eurosys2027/" target="_blank">Call for Artifacts</a>
-        </div>
-      </li>
-
-      <!-- Committees -->
-      <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           data-toggle="dropdown"
-           aria-haspopup="true"
-           aria-expanded="false">
-          Committees
-        </a>
-
-        <div class="dropdown-menu">
-          <a class="dropdown-item" href="organization.html">
-            Organizing Committee
-          </a>
-          <a class="dropdown-item" href="pc.html">
-            Program Committee
-          </a>
-          <a class="dropdown-item" href="https://sysartifacts.github.io/eurosys2027/committee" target="_blank">
-            Artifact Evaluation Committee
-          </a>
-        </div>
-      </li>
-
-      <!-- Attend -->
-      <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           data-toggle="dropdown"
-           aria-haspopup="true"
-           aria-expanded="false">
-          Attend
-        </a>
-
-        <div class="dropdown-menu">
-        <a class="dropdown-item" href="attend.html#accommodation">
-          Accommodation
-        </a>
-        <a class="dropdown-item" href="attend.html#getting-here">
-          Getting to Rabat
-        </a>
-        <a class="dropdown-item" href="attend.html#getting-around">
-          Getting around
-        </a>
-        <a class="dropdown-item" href="attend.html#explore">
-          Exploring Rabat
-        </a>
-        <a class="dropdown-item" href="attend.html#visa">
-          Visa
-        </a>
-        </div>
-      </li>
-
-      <!-- About -->
-      <li class="nav-item dropdown">
-        <a class="nav-link dropdown-toggle"
-           href="#"
-           data-toggle="dropdown"
-           aria-haspopup="true"
-           aria-expanded="false">
-          About
-        </a>
-
-        <div class="dropdown-menu">
-          <a class="dropdown-item" href="about.html">
-            About EuroSys
-          </a>
-          <a class="dropdown-item" href="code-of-conduct.html">
-            Code of Conduct
-          </a>
-          <a class="dropdown-item" href="diversity.html">
-            Diversity &amp; Inclusion
-          </a>
-        </div>
-      </li>
-
-    </ul>
-  </div>
-</div>
-
-  </nav>
+  <div id="nav-placeholder"></div>
 
   <!-- Header -->
 
@@ -487,6 +368,12 @@
   <script src="js/agency.min.js"></script>
 
   <script src="vendor/jquery/jquery.random-images.js"></script>
+
+  <script>
+    $(function(){
+      $("#nav-placeholder").load("nav.html");
+    });
+  </script>
 
 </body>
 </html>
